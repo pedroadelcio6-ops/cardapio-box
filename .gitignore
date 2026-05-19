@@ -1,0 +1,37 @@
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Node.js (caso use bundlers ou build tools)
+node_modules/
+dist/
+build/
+*.tgz
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+*.cache
+
+# Arquivos temporários
+*.tmp
+*.temp
+.DS_Store
+
+# Arquivos compilados
+*.css.map
+*.js.map
